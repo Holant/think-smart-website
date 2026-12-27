@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fallstudie Ingenieurkammer-Bau NRW: Open Space Bürokratieabbau mit KI-Synthese | Think Smart</title>
+  <meta name="description" content="Wie 50 Ingenieurinnen und Ingenieure der IK-Bau NRW 14 parallele Open-Space-Sessions zu Bürokratieabbau in fünf Problemfelder, drei Handlungshebel und einen 12-Monats-Fahrplan übersetzten.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="aci.css">
+  <style>
+    /* Case-Study Ergänzungen – streng im Think-Smart-CD (Architektur-Raster bleibt vollständig sichtbar) */
+    .case-back-link {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--c-bronze);
+      background: rgba(255,255,255,.88);
+      padding: 2px 6px 2px 0;
+    }
+    .case-back-link:hover, .case-back-link:focus-visible { color: var(--c-navy); text-decoration: underline; }
+
+    .case-kicker {
+      display: inline-block;
+      color: var(--c-bronze);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      background: rgba(255,255,255,.88);
+    }
+
+    .fact-box {
+      margin: 24px 0 8px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--c-navy);
+      background: rgba(252,250,248,.88);
+      max-width: 74ch;
+    }
+    .fact-box__title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--c-bronze);
+      margin-bottom: 12px;
+    }
+    .fact-list {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      row-gap: 10px;
+      column-gap: 16px;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .fact-list dt { font-weight: 700; color: var(--c-navy); }
+    .fact-list dd { margin: 0; color: var(--c-text); }
+
+    .case-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 14px 0 24px;
+      max-width: 74ch;
+    }
+    .case-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 14px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .case-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      background: var(--c-bronze);
+    }
+    .case-list strong { color: var(--c-navy); }
+
+    .gov-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 18px 0 22px;
+      max-width: 74ch;
+    }
+    .gov-step {
+      padding: 16px 16px 18px;
+      background: rgba(252,250,248,.88);
+      border-top: 3px solid var(--c-navy);
+    }
+    .gov-step--accent { border-top-color: var(--c-bronze); }
+    .gov-step__title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--c-navy);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .gov-step p { font-size: 14.5px; line-height: 1.6; }
+
+    .case-link {
+      color: var(--c-bronze);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .case-link:hover, .case-link:focus-visible { color: var(--c-navy); }
+
+    .source-box {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-left: 2px solid var(--c-bronze);
+      background: rgba(252,250,248,.88);
+      max-width: 74ch;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    .source-box strong { color: var(--c-navy); }
+
+    .page-case .practice-callout {
+      margin: 22px 0 6px;
+      max-width: 74ch;
+      background: rgba(252,250,248,.88);
+    }
+
+    @media (max-width: 820px) {
+      .fact-list { grid-template-columns: 1fr; row-gap: 4px; }
+      .fact-list dd { margin-bottom: 10px; }
+      .gov-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vom Reizthema zum 12-Monats-Fahrplan: Der Open Space „Bürokratieabbau“ der Ingenieurkammer-Bau NRW",
+  "description": "Wie 50 Ingenieurinnen und Ingenieure der IK-Bau NRW 14 parallele Open-Space-Sessions zu Bürokratieabbau in fünf Problemfelder, drei Handlungshebel und einen 12-Monats-Fahrplan übersetzten.",
+  "inLanguage": "de",
+  "author": {
+    "@type": "Person",
+    "name": "Rolf Schneidereit"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Think Smart LLC",
+    "url": "https://think-smart.io"
+  },
+  "about": "Augmented Collective Intelligence (ACI) – Open Space",
+  "citation": "https://ikbaunrw.de/kammer/aktuell/meldungen/Open-Space-2025-Buerokratieabbau-Wie-Verwaltung-einfacher-werden-kann-.php"
+}
+  </script>
+</head>
+<body class="page-aci page-case">
+
+  <div id="ts-menu-slot"></div>
+  <div id="ts-header-slot"></div>
+
+  <main>
+    <section class="aci-hero">
+      <div class="grid section-grid">
+        <div class="left">
+          <div class="stage logo-stage logo-stage--hero" data-placeholder="assets/TS_ACI.png fehlt" id="aciHeroStage">
+            <div class="asset-box aci-logo-box">
+              <img src="assets/TS_ACI.png" alt="Think Smart ACI Logo" class="asset-media" onload="this.classList.add('is-loaded');" onerror="this.style.display='none'; this.closest('.logo-stage--hero').classList.add('is-missing');">
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <a class="case-back-link" href="aci.html">&larr; Zurück zu Augmented Collective Intelligence (ACI)</a><br>
+          <span class="case-kicker">Fallstudie · Ingenieurkammer-Bau NRW</span><br>
+          <h1>Vom Reizthema zum 12-Monats-Fahrplan: Der Open Space „Bürokratieabbau“ der Ingenieurkammer-Bau NRW</h1>
+          <p class="hero-subhead">Wie 50 Fachleute aus 14 parallelen, selbstorganisierten Sessions keinen losen Zettelhaufen machten, sondern eine handlungsfähige Agenda für Kammer, Politik und Mitglieder.</p>
+
+          <div class="fact-box">
+            <div class="fact-box__title">Fakten im Überblick</div>
+            <dl class="fact-list">
+              <dt>Auftraggeber</dt>
+              <dd>Ingenieurkammer-Bau Nordrhein-Westfalen (IK-Bau NRW), Ausschuss Nachhaltigkeit</dd>
+              <dt>Anlass, Ort & Datum</dt>
+              <dd>Open Space „Bürokratieabbau – Wie kann Verwaltung einfacher werden?“, Zinkfabrik Altenberg in Oberhausen, 25. November 2025</dd>
+              <dt>Teilnehmende & Basis</dt>
+              <dd>Rund 50 Ingenieurinnen und Ingenieure; 14 selbstorganisierte Sessions in zwei Arbeitsphasen (je sieben Thementische), parallel digital protokolliert</dd>
+              <dt>Prozessdesign</dt>
+              <dd>Einstieg per Fish-Bowl-Diskussion (inkl. gelungener Praxisbeispiele wie EasyCode Stahlbau NRW), danach zwei selbstorganisierte Open-Space-Runden à 60 Minuten</dd>
+              <dt>KI-Rolle im Prozess</dt>
+              <dd>Übergreifende Synthese aller 14 Gruppenprotokolle zu fünf Problemfeldern, systemischer Ursachenanalyse, drei zentralen Handlungshebeln und einem 3- bis 12-Monats-Fahrplan</dd>
+              <dt>Governance & Hoheit</dt>
+              <dd>Ausschließliche Datenbasis sind die von den Arbeitsgruppen selbst geschriebenen Protokolle · KI bündelt und gewichtet · Einordnung, Priorisierung und Umsetzungshoheit liegen vollständig bei der Kammer</dd>
+              <dt>Sichtbares Ergebnis</dt>
+              <dd>24-seitiger Ergebnisbericht der IK-Bau NRW (2025) mit klarer Akteurs-Zuordnung (Kammer, Politik, Mitglieder), acht konkreten Umsetzungs-Empfehlungen und direkter Mitarbeit von Teilnehmenden in vier Themenfeldern</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Die Ausgangslage: Ein Reizthema ohne Meckerkultur bearbeiten</h2>
+          <div class="text-block"><p><span class="readable">Formulare, Prüfvermerke, unklare Zuständigkeiten, endlose Fristen: Kaum ein Thema weckt im Ingenieuralltag so schnell Frust wie Bürokratie. Fachtagungen zu diesem Thema bergen deshalb ein bekanntes Risiko. Oft bleibt es bei lautem Klagen über „die Politik“ – und bei offenen Formaten wie einem Open Space bleiben am Ende ein Dutzend unverbundener Flipchart-Fotos liegen, die niemand mehr zu einem Gesamtbild zusammenfügt.</span></p></div>
+          <div class="text-block"><p><span class="readable">Die Ingenieurkammer-Bau NRW wählte am 25. November 2025 in der Zinkfabrik Altenberg in Oberhausen einen anderen Weg. Rund 50 Ingenieurinnen und Ingenieure suchten einen Tag lang Antworten auf eine präzise Frage: Was blockiert uns – und wie können wir das ändern?</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Das Prozessdesign: Fish-Bowl als Rahmen, 14 Sessions in Selbstorganisation</h2>
+          <div class="text-block"><p><span class="readable">Den Auftakt bildete eine Fish-Bowl-Diskussion: Ein kleiner Innenkreis diskutierte, während alle anderen zuhörten und jederzeit einen freien Stuhl übernehmen konnten. So entstand in kurzer Zeit ein realistisches Bild der Hürden im Genehmigungsalltag – gepaart mit der Erinnerung, dass Veränderung gelingt, etwa durch die Vereinfachung des Eurocodes für den Stahlbau (EasyCode) in Nordrhein-Westfalen.</span></p></div>
+          <div class="text-block"><p><span class="readable">Danach öffnete sich der Open Space. Die Teilnehmenden brachten ihre dringendsten Themen selbst an die Themenwand und arbeiteten in zwei Runden an jeweils sieben parallelen Thementischen. In 14 selbstorganisierten Sessions von je einer Stunde diskutierten die Gruppen frei und lösungsorientiert – und hielten ihre Ergebnisse parallel direkt digital fest.</span></p></div>
+
+          <h3>Querverbindungen statt 14 isolierter Fotoprotokolle</h3>
+          <div class="text-block"><p><span class="readable">Auf ausschließlicher Basis der 14 Gruppenprotokolle legte die KI-Auswertung die strukturellen Muster frei und verdichtete das gesamte Material zu fünf übergreifenden Problemfeldern: Föderalismus und Regulierungschaos (16 Bundesländer, 16 Bauordnungen), eine von Fehlerangst geprägte Mentalität und Entscheidungskultur, analoge Medienbrüche in der Digitalisierung, mangelndes Vertrauen in fachliche Verantwortung sowie der wachsende demografische Personalmangel in Behörden und Büros.</span></p></div>
+          <div class="text-block"><p><span class="readable">Statt pauschaler Bürokratie-Kritik schälte die Auswertung zudem das reale Dilemma der Bürokratie heraus: Regeln schaffen Rechtssicherheit, Schutz und Qualität – kippen aber in Stillstand, sobald sie zum Selbstzweck werden oder wegen Überregulierung nicht mehr anwendbar sind.</span></p></div>
+
+          <div class="practice-callout">
+            <div class="practice-kicker">„Bürokratie soll nicht zum Selbstzweck werden, sodass sie benutzt wird, Entwicklungen zu verhindern, nur weil es jemandem nicht gefällt.“</div>
+            <p>O-Ton aus den selbstorganisierten Arbeitsgruppen des Open Space in Oberhausen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Drei konkrete Hebel – mit klarer Zuständigkeit statt Ohnmacht</h2>
+          <div class="text-block"><p><span class="readable">Der entscheidende Unterschied zeigte sich bei den Lösungen. Die Synthese filterte aus den 14 Sessions drei zentrale Hebelstellen heraus – und trennte bei jeder sauber, was die Kammer selbst anstoßen kann, was die Politik liefern muss und was Mitglieder unmittelbar umsetzen können:</span></p></div>
+          <ul class="case-list">
+            <li><span class="readable"><strong>Digitalisierung konkret machen – von der Forderung zu Pilotprojekten:</strong> Ein digitaler Ingenieur-Ausweis statt Stempel, ein Pilotprojekt für digitale Bauanträge mit einer kooperationswilligen Kommune, Online-Schulungen zu KI über die Ingenieurakademie sowie Checklisten für intelligente Vollständigkeitsprüfungen.</span></li>
+            <li><span class="readable"><strong>Vereinheitlichung vorantreiben – Föderalismus pragmatisch gestalten:</strong> Gezielte Ansprache der Bauministerkonferenz für eine verbindliche Musterbauordnung, Best-Practice-Vergleiche zwischen Bundesländern und ein Verfallsdatum für Verordnungen nach dem Grundsatz „Überarbeiten und Abschaffen vor Neuerschaffen“.</span></li>
+            <li><span class="readable"><strong>Vertrauen stärken – Verantwortung delegieren:</strong> Weniger doppelte Prüfungen und unnötige Gutachten, ein Positionspapier zu „Pragmatischen Entscheidungen mit Sachverstand“, praxistaugliche Integration von Einzelfall-Zustimmungen (ZiE/vbG) sowie transparente Auswertung vereinfachter Verfahren wie dem „Turbo Gebäude Typ E“.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Klare Governance und ein Fahrplan für zwölf Monate</h2>
+          <div class="text-block"><p><span class="readable">Statt einer unverbindlichen Ideensammlung schließt der 24-seitige Bericht der Kammer mit acht konkreten Empfehlungen für die ersten 3 sowie 6 bis 12 Monate – von der Gründung einer Arbeitsgruppe „Bürokratieabbau“ und dem Start der KI-Schulungen bis zum Pilotprojekt „Digitaler Ausweis“ und einer Fachveranstaltung mit Behörden und Politik. Noch vor Ort erklärten sich engagierte Teilnehmende aus vier Themenfeldern bereit, aktiv weiterzuarbeiten.</span></p></div>
+          <div class="gov-grid">
+            <div class="gov-step">
+              <div class="gov-step__title">1. Selbstorganisierte Basis</div>
+              <p>Alle 14 Arbeitsgruppen verfassten ihre Protokolle eigenständig – sie bilden die alleinige, unverfälschte Datengrundlage.</p>
+            </div>
+            <div class="gov-step gov-step--accent">
+              <div class="gov-step__title">2. Übergreifende KI-Synthese</div>
+              <p>Die KI bündelte die parallelen Ergebnisse zu fünf Problemfeldern, drei Handlungshebeln und einem klaren Umsetzungsraster.</p>
+            </div>
+            <div class="gov-step">
+              <div class="gov-step__title">3. Volle Hoheit der Kammer</div>
+              <p>Einordnung, politische Gewichtung und Entscheidung über alle Folgeschritte liegen vollständig bei der Kammer und ihren Gremien.</p>
+            </div>
+          </div>
+          <div class="source-box">
+            <strong>Offizieller Bericht der Ingenieurkammer-Bau NRW:</strong><br>
+            <a class="case-link" href="https://ikbaunrw.de/kammer/aktuell/meldungen/Open-Space-2025-Buerokratieabbau-Wie-Verwaltung-einfacher-werden-kann-.php" target="_blank" rel="noopener">Zur Meldung „Open Space 2025: Bürokratieabbau – Wie Verwaltung einfacher werden kann“ auf ikbaunrw.de</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section aci-cta-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <div class="cta-panel">
+            <h2 class="cta-title">Planen Sie einen Open Space, ein Barcamp oder ein Mitgliederforum?</h2>
+            <p>In einem kurzen Erstgespräch zum Vorausdenken klären wir offen, wie offene Beteiligung und strukturierte KI-Synthese sauber zusammenspielen – damit aus der Energie im Raum ein tragfähiger Arbeitsplan wird.</p>
+            <a class="solid-btn" href="mailto:hello@think-smart.io?subject=Erstgespr%C3%A4ch%20ACI%20%E2%80%93%20Fallstudie%20Open%20Space">Erstgespräch anfragen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ts-footer-slot"></div>
+
+  <script src="components.js"></script>
+  <script>
+    ThinkSmartComponents.mount();
+  </script>
+
+  <script data-goatcounter="https://thinksmart.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>

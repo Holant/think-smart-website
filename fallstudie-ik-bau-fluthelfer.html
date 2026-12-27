@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fallstudie Ingenieurkammer-Bau NRW: KI-gestütztes Fluthelfersymposium | Think Smart</title>
+  <meta name="description" content="Wie 65 Fluthelfer der Ingenieurkammer-Bau NRW in drei Dialogrunden ohne Fachvorträge eine 40-seitige Handlungsanleitung erarbeiteten – mit KI-Verdichtung zwischen den Runden und voller redaktioneller Hoheit.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="aci.css">
+  <style>
+    /* Case-Study Ergänzungen – streng im Think-Smart-CD (Architektur-Raster bleibt vollständig sichtbar) */
+    .case-back-link {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--c-bronze);
+      background: rgba(255,255,255,.88);
+      padding: 2px 6px 2px 0;
+    }
+    .case-back-link:hover, .case-back-link:focus-visible { color: var(--c-navy); text-decoration: underline; }
+
+    .case-kicker {
+      display: inline-block;
+      color: var(--c-bronze);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      background: rgba(255,255,255,.88);
+    }
+
+    .fact-box {
+      margin: 24px 0 8px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--c-navy);
+      background: rgba(252,250,248,.88);
+      max-width: 74ch;
+    }
+    .fact-box__title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--c-bronze);
+      margin-bottom: 12px;
+    }
+    .fact-list {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      row-gap: 10px;
+      column-gap: 16px;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .fact-list dt {
+      font-weight: 700;
+      color: var(--c-navy);
+    }
+    .fact-list dd {
+      margin: 0;
+      color: var(--c-text);
+    }
+
+    .case-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 14px 0 24px;
+      max-width: 74ch;
+    }
+    .case-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 14px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .case-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      background: var(--c-bronze);
+    }
+    .case-list strong { color: var(--c-navy); }
+
+    .gov-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 18px 0 22px;
+      max-width: 74ch;
+    }
+    .gov-step {
+      padding: 16px 16px 18px;
+      background: rgba(252,250,248,.88);
+      border-top: 3px solid var(--c-navy);
+    }
+    .gov-step--accent { border-top-color: var(--c-bronze); }
+    .gov-step__title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--c-navy);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .gov-step p {
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    .case-link {
+      color: var(--c-bronze);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .case-link:hover, .case-link:focus-visible { color: var(--c-navy); }
+
+    .source-box {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-left: 2px solid var(--c-bronze);
+      background: rgba(252,250,248,.88);
+      max-width: 74ch;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    .source-box strong { color: var(--c-navy); }
+
+    .page-case .practice-callout {
+      margin: 22px 0 6px;
+      max-width: 74ch;
+      background: rgba(252,250,248,.88);
+    }
+
+    @media (max-width: 820px) {
+      .fact-list { grid-template-columns: 1fr; row-gap: 4px; }
+      .fact-list dd { margin-bottom: 10px; }
+      .gov-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Vom Einsatzwissen zur Handlungsanleitung: Das Fluthelfersymposium der Ingenieurkammer-Bau NRW",
+  "description": "Wie 65 Fluthelfer der Ingenieurkammer-Bau NRW in drei Dialogrunden ohne Fachvorträge eine 40-seitige Handlungsanleitung erarbeiteten – mit KI-Verdichtung zwischen den Runden und voller redaktioneller Hoheit.",
+  "inLanguage": "de",
+  "author": {
+    "@type": "Person",
+    "name": "Rolf Schneidereit"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Think Smart LLC",
+    "url": "https://think-smart.io"
+  },
+  "about": "Augmented Collective Intelligence (ACI)",
+  "citation": "https://ikbaunrw.de/kammer/aktuell/meldungen/Von-der-Erfahrung-zur-Umsetzung-IK-Bau-NRW-veroeffentlicht-Abschlussdokument-zur-Fluthilfe.php"
+}
+  </script>
+</head>
+<body class="page-aci page-case">
+
+  <div id="ts-menu-slot"></div>
+  <div id="ts-header-slot"></div>
+
+  <main>
+    <section class="aci-hero">
+      <div class="grid section-grid">
+        <div class="left">
+          <div class="stage logo-stage logo-stage--hero" data-placeholder="assets/TS_ACI.png fehlt" id="aciHeroStage">
+            <div class="asset-box aci-logo-box">
+              <img src="assets/TS_ACI.png" alt="Think Smart ACI Logo" class="asset-media" onload="this.classList.add('is-loaded');" onerror="this.style.display='none'; this.closest('.logo-stage--hero').classList.add('is-missing');">
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <a class="case-back-link" href="aci.html">&larr; Zurück zu Augmented Collective Intelligence (ACI)</a><br>
+          <span class="case-kicker">Fallstudie · Ingenieurkammer-Bau NRW</span><br>
+          <h1>Vom Einsatzwissen zur Handlungsanleitung: Das Fluthelfersymposium der Ingenieurkammer-Bau NRW</h1>
+          <p class="hero-subhead">Wie 65 Fachleute ohne eine einzige Vortragsfolie in drei Dialogrunden einen demokratisch geprüften Erfahrungsschatz hoben – und daraus konkrete Schritte für künftige Krisen ableiteten.</p>
+
+          <div class="fact-box">
+            <div class="fact-box__title">Fakten im Überblick</div>
+            <dl class="fact-list">
+              <dt>Auftraggeber</dt>
+              <dd>Ingenieurkammer-Bau Nordrhein-Westfalen (IK-Bau NRW), unter Beteiligung der Ingenieurkammer Sachsen</dd>
+              <dt>Anlass & Datum</dt>
+              <dd>Symposium „Bilanz und Lehren aus der Flutkatastrophe 2021“, 10. September 2024</dd>
+              <dt>Teilnehmende & Basis</dt>
+              <dd>65 Fluthelferinnen, Fluthelfer und Fachleute; rund 1.200 schriftliche Beiträge</dd>
+              <dt>Prozessdesign</dt>
+              <dd>Drei einstündige Dialogrunden an Vierertischen (Sprechen und gegenseitiges Protokollieren im Wechsel), bewusster Verzicht auf Grußworte und Fachvorträge</dd>
+              <dt>KI-Rolle im Prozess</dt>
+              <dd>Zwischen-Verdichtung vor Runde 3 (zehn gezielte Vertiefungsfragen) sowie 27-seitiger Rohentwurf noch am selben Nachmittag</dd>
+              <dt>Governance & Hoheit</dt>
+              <dd>KI-Rohentwurf (nur aus eigenen Beiträgen) · befristete Prüfung durch die „organische Intelligenz“ der Teilnehmenden · redaktionelle Endbearbeitung durch die Geschäftsstelle</dd>
+              <dt>Sichtbares Ergebnis</dt>
+              <dd>Veröffentlichte 40-seitige Broschüre (Mai 2025) als Grundlage für Fachgespräche u. a. mit der Psychotherapeutenkammer NRW und dem Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK)</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Die Ausgangslage: Erfahrung sichern, statt sie zu verwalten</h2>
+          <div class="text-block"><p><span class="readable">Drei Jahre nach der Flutkatastrophe vom Juli 2021 stand die Ingenieurkammer-Bau NRW vor einer heiklen Aufgabe. 438 ihrer Mitglieder hatten nach dem Hochwasser Schäden begutachtet, Bauwerke gesichert und den Wiederaufbau begleitet. Dieses wertvolle Erfahrungswissen lag verteilt in Hunderten Köpfen – und drohte im Alltag verloren zu gehen.</span></p></div>
+          <div class="text-block"><p><span class="readable">Für ihr Symposium traf die Kammer deshalb eine bewusste Entscheidung: Sie strich klassische Grußworte und wissenschaftliche Fachvorträge komplett aus dem Programm. Wer Praktikerinnen und Praktiker mit jahrelanger Einsatzerfahrung zusammenbringt, verschenkt Potenzial, wenn sie sechs Stunden lang in Stuhlreihen zuhören.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Das Prozessdesign: Drei Runden an Vierertischen</h2>
+          <div class="text-block"><p><span class="readable">Statt vor einer großen Bühne arbeiteten die 65 Teilnehmenden an Vierertischen. In drei einstündigen Gesprächsrunden wechselten sie fest zwischen Sprechen und gegenseitigem Protokollieren: zuerst aus der Sicht der Betroffenen, danach aus ihrer eigenen Perspektive als Ingenieurinnen und Ingenieure, schließlich mit Blick auf künftige Krisen.</span></p></div>
+          <div class="text-block"><p><span class="readable">Diese klare Choreografie schuf sofort eine andere Gesprächskultur. Routinierte Wortführer dominierten nicht den Raum; leise Fachstimmen erhielten dasselbe Gewicht wie laute. Über den Tag kamen rund 1.200 schriftliche Beiträge zusammen.</span></p></div>
+
+          <h3>Der Hebel zwischen den Runden</h3>
+          <div class="text-block"><p><span class="readable">Der entscheidende Unterschied geschah nicht erst beim Protokoll danach, sondern in der Pause vor Runde drei. Während sich die Gäste stärkten, verdichtete eine KI-Analyse die ersten beiden Runden zu zehn zugespitzten Vertiefungsfragen für die Schlussrunde.</span></p></div>
+
+          <div class="practice-callout">
+            <div class="practice-kicker">„Das haben Sie doch geschrieben!“</div>
+            <p>Spontaner Zuruf eines Teilnehmers, als die zehn Fragen auf der Leinwand erschienen. Die Analyse hatte keine bloßen Stichworte gezählt, sondern Muster und blinde Flecken sichtbar gemacht – darunter die seelische Belastung der Einsatzkräfte nach wochenlanger Schadensaufnahme im Krisengebiet. Ein Thema, das an vielen Tischen mitschwang, im großen Plenum aber leicht untergegangen wäre.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Vom Rückblick zur konkreten Lern- und Handlungsanleitung</h2>
+          <div class="text-block"><p><span class="readable">Die Auswertung blieb nicht bei einer Rückschau stehen. Sie schärfte den Blick dafür, wo sich Betroffene und Fachleute einig sind – etwa bei fehlender Frühwarnung und unklaren Zuständigkeiten – und wo ihre Bedürfnisse kollidieren: Betroffene brauchen im Akutfall rasche Hilfe und Sicherheit, während Ingenieure langfristige Planung und pragmatisches Handeln unter Unsicherheit betonen.</span></p></div>
+          <div class="text-block"><p><span class="readable">Vor allem aber lieferte der Tag der Kammer eine konkrete Anleitung zum Lernen und Weiterentwickeln – gegliedert nach Zielgruppen und nach kurz-, mittel- und langfristigem Zeithorizont:</span></p></div>
+          <ul class="case-list">
+            <li><span class="readable"><strong>Kammer & Qualifizierung:</strong> Aufbau eines landesweiten Expertenpools für schnelle Mobilisierung, feste Checklisten und Standardverfahren für Kriseneinsätze sowie die gezielte Aufnahme von Katastrophenmanagement, Krisenintervention und psychologischer Erster Hilfe in Fortbildungen und Studiengänge (samt eigener Kompetenz-Matrix).</span></li>
+            <li><span class="readable"><strong>Planung & Infrastruktur:</strong> Überflutungssichere Verkehrswege und Brücken ohne Mittelpfeiler im Gewässer, höhere Gradiente und durchlässige Geländer, vorab asphaltierte Rettungswege, beschleunigte Genehmigungen nach dem Vorbild von neun Schnellbaubrücken in fünf Monaten sowie eine kritische Prüfung gewohnter Routinen („Warum im Keller die Hauptversorgung planen?“).</span></li>
+            <li><span class="readable"><strong>Steuerung & Ethik:</strong> Klare verwaltungsübergreifende Verantwortlichkeiten und der offene Umgang mit Zielkonflikten – etwa zwischen schnellem Wiederaufbau und Umsiedlung oder zwischen Datenschutz und Krisensicherheit.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Volle Hoheit durch dreistufige Governance</h2>
+          <div class="text-block"><p><span class="readable">Statt ungeprüfter KI-Texte sicherte eine klare dreistufige Verantwortungsteilung die fachliche Qualität und demokratische Legitimation des Ergebnisses:</span></p></div>
+          <div class="gov-grid">
+            <div class="gov-step">
+              <div class="gov-step__title">1. Rohentwurf am selben Tag</div>
+              <p>Noch am Nachmittag erhielten alle Teilnehmenden einen 27-seitigen KI-Rohentwurf – erstellt ausschließlich auf Grundlage der rund 1.200 eigenen Beiträge.</p>
+            </div>
+            <div class="gov-step gov-step--accent">
+              <div class="gov-step__title">2. Echo-Phase („organische Intelligenz“)</div>
+              <p>In einem befristeten Zeitfenster prüfte und ergänzte die „organische Intelligenz“ der Teilnehmenden den Text; besonders im Bereich Infrastruktur flossen gezielte Korrekturen ein.</p>
+            </div>
+            <div class="gov-step">
+              <div class="gov-step__title">3. Redaktionelle Hoheit der Kammer</div>
+              <p>Die Geschäftsstelle übernahm die redaktionelle Endbearbeitung, verfasste Einleitung, Übersicht und Dank selbst und ordnete Detailanalysen wie Konfliktfelder und Zeitstrahlen in den Anhang.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Ergebnis mit Wirkung über den Tag hinaus</h2>
+          <div class="text-block"><p><span class="readable">Aus dem eintägigen Symposium entstand eine 40-seitige, öffentlich publizierte Broschüre, die bereits in die Praxis wirkt: Die Kammer brachte die Ergebnisse unmittelbar in Fachgespräche mit der Psychotherapeutenkammer NRW (zur psychologischen Vorbereitung von Einsatzkräften) sowie mit dem Bundesamt für Bevölkerungsschutz und Katastrophenhilfe (BBK) ein.</span></p></div>
+          <div class="source-box">
+            <strong>Originaldokument der Ingenieurkammer-Bau NRW:</strong><br>
+            <a class="case-link" href="https://ikbaunrw.de/kammer/aktuell/meldungen/Von-der-Erfahrung-zur-Umsetzung-IK-Bau-NRW-veroeffentlicht-Abschlussdokument-zur-Fluthilfe.php" target="_blank" rel="noopener">Zur offiziellen Meldung und zum Download der Ergebnisbroschüre auf ikbaunrw.de</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section aci-cta-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <div class="cta-panel">
+            <h2 class="cta-title">Steht in Ihrem Verband oder Ihrer Kammer eine ähnliche Klärung an?</h2>
+            <p>Ob Fachtagung, Mitgliederforum oder Vorstandsklausur: In einem kurzen Erstgespräch zum Vorausdenken klären wir offen, ob ein solches Prozessdesign zu Ihrem Thema passt – und wo klassische Formate sinnvoller bleiben.</p>
+            <a class="solid-btn" href="mailto:hello@think-smart.io?subject=Erstgespr%C3%A4ch%20ACI%20%E2%80%93%20Fallstudie%20IK-Bau">Erstgespräch anfragen</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ts-footer-slot"></div>
+
+  <script src="components.js"></script>
+  <script>
+    ThinkSmartComponents.mount();
+  </script>
+
+  <script data-goatcounter="https://thinksmart.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>

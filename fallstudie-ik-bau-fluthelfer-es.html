@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caso práctico IK-Bau NRW: Simposio sobre inundaciones apoyado con IA | Think Smart</title>
+  <meta name="description" content="Cómo 65 ingenieros de la IK-Bau NRW elaboraron en tres rondas de diálogo y sin ponencias frontales una guía de acción de 40 páginas, con síntesis de IA entre rondas y plena soberanía editorial.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="components.css">
+  <link rel="stylesheet" href="aci.css">
+  <style>
+    /* Case-Study Ergänzungen – streng im Think-Smart-CD (Architektur-Raster bleibt vollständig sichtbar) */
+    .case-back-link {
+      display: inline-block;
+      margin-bottom: 18px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--c-bronze);
+      background: rgba(255,255,255,.88);
+      padding: 2px 6px 2px 0;
+    }
+    .case-back-link:hover, .case-back-link:focus-visible { color: var(--c-navy); text-decoration: underline; }
+
+    .case-kicker {
+      display: inline-block;
+      color: var(--c-bronze);
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+      background: rgba(255,255,255,.88);
+    }
+
+    .fact-box {
+      margin: 24px 0 8px;
+      padding: 18px 20px;
+      border-left: 3px solid var(--c-navy);
+      background: rgba(252,250,248,.88);
+      max-width: 74ch;
+    }
+    .fact-box__title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      color: var(--c-bronze);
+      margin-bottom: 12px;
+    }
+    .fact-list {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      row-gap: 10px;
+      column-gap: 16px;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .fact-list dt {
+      font-weight: 700;
+      color: var(--c-navy);
+    }
+    .fact-list dd {
+      margin: 0;
+      color: var(--c-text);
+    }
+
+    .case-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 14px 0 24px;
+      max-width: 74ch;
+    }
+    .case-list li {
+      position: relative;
+      padding-left: 18px;
+      margin-bottom: 14px;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+    .case-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 10px;
+      width: 6px;
+      height: 6px;
+      background: var(--c-bronze);
+    }
+    .case-list strong { color: var(--c-navy); }
+
+    .gov-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      margin: 18px 0 22px;
+      max-width: 74ch;
+    }
+    .gov-step {
+      padding: 16px 16px 18px;
+      background: rgba(252,250,248,.88);
+      border-top: 3px solid var(--c-navy);
+    }
+    .gov-step--accent { border-top-color: var(--c-bronze); }
+    .gov-step__title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--c-navy);
+      margin-bottom: 8px;
+      line-height: 1.35;
+    }
+    .gov-step p {
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+
+    .case-link {
+      color: var(--c-bronze);
+      font-weight: 600;
+      text-decoration: underline;
+    }
+    .case-link:hover, .case-link:focus-visible { color: var(--c-navy); }
+
+    .source-box {
+      margin-top: 22px;
+      padding: 16px 18px;
+      border-left: 2px solid var(--c-bronze);
+      background: rgba(252,250,248,.88);
+      max-width: 74ch;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    .source-box strong { color: var(--c-navy); }
+
+    .page-case .practice-callout {
+      margin: 22px 0 6px;
+      max-width: 74ch;
+      background: rgba(252,250,248,.88);
+    }
+
+    @media (max-width: 820px) {
+      .fact-list { grid-template-columns: 1fr; row-gap: 4px; }
+      .fact-list dd { margin-bottom: 10px; }
+      .gov-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "De la experiencia en terreno a una guía de acción: El simposio de la Cámara de Ingenieros Civiles IK-Bau NRW",
+  "description": "Cómo 65 ingenieros de la IK-Bau NRW elaboraron en tres rondas de diálogo y sin ponencias frontales una guía de acción de 40 páginas, con síntesis de IA entre rondas y plena soberanía editorial.",
+  "inLanguage": "es",
+  "author": {
+    "@type": "Person",
+    "name": "Rolf Schneidereit"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Think Smart LLC",
+    "url": "https://think-smart.io"
+  },
+  "about": "Augmented Collective Intelligence (ACI)",
+  "citation": "https://ikbaunrw.de/kammer/aktuell/meldungen/Von-der-Erfahrung-zur-Umsetzung-IK-Bau-NRW-veroeffentlicht-Abschlussdokument-zur-Fluthilfe.php"
+}
+  </script>
+</head>
+<body class="page-aci page-case">
+
+  <div id="ts-menu-slot"></div>
+  <div id="ts-header-slot"></div>
+
+  <main>
+    <section class="aci-hero">
+      <div class="grid section-grid">
+        <div class="left">
+          <div class="stage logo-stage logo-stage--hero" data-placeholder="Falta assets/TS_ACI.png" id="aciHeroStage">
+            <div class="asset-box aci-logo-box">
+              <img src="assets/TS_ACI.png" alt="Think Smart ACI Logo" class="asset-media" onload="this.classList.add('is-loaded');" onerror="this.style.display='none'; this.closest('.logo-stage--hero').classList.add('is-missing');">
+            </div>
+          </div>
+        </div>
+
+        <div class="right">
+          <a class="case-back-link" href="aci-es.html">&larr; Volver a Augmented Collective Intelligence (ACI)</a><br>
+          <span class="case-kicker">Caso práctico · Cámara de Ingenieros Civiles IK-Bau NRW</span><br>
+          <h1>De la experiencia en terreno a una guía de acción: El simposio de la Cámara de Ingenieros Civiles IK-Bau NRW</h1>
+          <p class="hero-subhead">Cómo 65 especialistas, sin una sola diapositiva de conferencia, convirtieron su experiencia en tres rondas de diálogo en un documento validado colectivamente — y en lecciones concretas para futuras crisis.</p>
+
+          <div class="fact-box">
+            <div class="fact-box__title">Datos clave en resumen</div>
+            <dl class="fact-list">
+              <dt>Organización</dt>
+              <dd>Cámara de Ingenieros Civiles de Renania del Norte-Westfalia (IK-Bau NRW), con participación de la Cámara de Ingenieros de Sajonia</dd>
+              <dt>Ocasión y fecha</dt>
+              <dd>Simposio «Balance y lecciones de la catástrofe de las inundaciones de 2021», 10 de septiembre de 2024</dd>
+              <dt>Participantes y base</dt>
+              <dd>65 ingenieras, ingenieros y especialistas voluntarios; alrededor de 1.200 aportes escritos</dd>
+              <dt>Diseño del proceso</dt>
+              <dd>Tres rondas de diálogo de una hora en mesas de cuatro personas (alternando hablar y registrar), renunciando deliberadamente a discursos y ponencias frontales</dd>
+              <dt>Rol de la IA</dt>
+              <dd>Síntesis intermedia antes de la ronda 3 (diez preguntas precisas de profundización) y borrador estructurado de 27 páginas entregado esa misma tarde</dd>
+              <dt>Gobernanza y control</dt>
+              <dd>Borrador inicial de IA (solo a partir de los aportes propios) · revisión acotada por la «inteligencia orgánica» de los participantes · edición final a cargo de la dirección de la Cámara</dd>
+              <dt>Resultado tangible</dt>
+              <dd>Publicación oficial de 40 páginas (mayo de 2025) que dio paso a mesas técnicas con la Cámara de Psicoterapeutas de NRW y la Oficina Federal de Protección Civil y Asistencia en Catástrofes (BBK)</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>El punto de partida: Resguardar la experiencia en lugar de archivarla</h2>
+          <div class="text-block"><p><span class="readable">Tres años después de las graves inundaciones de julio de 2021 en el oeste de Alemania, la Cámara de Ingenieros Civiles de Renania del Norte-Westfalia (IK-Bau NRW) afrontaba un reto exigente. 438 de sus miembros habían evaluado daños, asegurado estructuras y acompañado la reconstrucción sobre el terreno. Ese valioso conocimiento práctico seguía disperso en cientos de cabezas — y corría el riesgo de perderse en la rutina diaria.</span></p></div>
+          <div class="text-block"><p><span class="readable">Para su simposio, la Cámara tomó una decisión valiente: eliminó por completo los saludos protocolarios y las conferencias magistrales. Reunir a profesionales con años de experiencia en terreno para que escuchen durante seis horas sentados en filas desperdicia justamente el saber que se busca recuperar.</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>El diseño del proceso: Tres rondas en mesas de cuatro</h2>
+          <div class="text-block"><p><span class="readable">En lugar de mirar hacia un escenario, las 65 personas participantes trabajaron en mesas de cuatro. Durante tres rondas de una hora alternaron de forma fija entre exponer y registrar los aportes de sus colegas: primero desde la perspectiva de las personas afectadas, luego desde su propio rol como ingenieros y, por último, proyectando conclusiones para futuras catástrofes.</span></p></div>
+          <div class="text-block"><p><span class="readable">Esta coreografía sencilla transformó de inmediato la dinámica de conversación. Ningún orador habitual dominó la sala y las voces técnicas más discretas tuvieron el mismo peso que las más elocuentes. A lo largo de la jornada se reunieron unos 1.200 aportes escritos.</span></p></div>
+
+          <h3>La palanca entre rondas</h3>
+          <div class="text-block"><p><span class="readable">La verdadera diferencia no ocurrió al final del día al redactar el acta, sino en la pausa previa a la tercera ronda. Mientras los participantes tomaban café, un análisis con IA condensó las dos primeras rondas en diez preguntas precisas para orientar el cierre.</span></p></div>
+
+          <div class="practice-callout">
+            <div class="practice-kicker">«¡Eso lo escribió usted!»</div>
+            <p>Exclamación espontánea de un participante al ver las diez preguntas en la pantalla. El análisis no se limitó a contar palabras clave, sino que sacó a la luz patrones y puntos ciegos — entre ellos la fuerte carga psicológica que sufrieron los equipos tras semanas evaluando daños en zonas devastadas. Un tema presente en muchas mesas que en un plenario clásico habría pasado fácilmente inadvertido.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Más que un balance: Una guía concreta para aprender y mejorar</h2>
+          <div class="text-block"><p><span class="readable">El análisis fue mucho más allá de una mirada retrospectiva. Mostró con nitidez dónde coinciden afectados y especialistas —falta de alerta temprana, competencias poco claras, desgaste emocional— y dónde chocan sus perspectivas: quienes sufren la catástrofe necesitan alivio inmediato y certeza, mientras que los ingenieros priorizan la planificación a largo plazo y el criterio pragmático bajo incertidumbre.</span></p></div>
+          <div class="text-block"><p><span class="readable">Sobre todo, la jornada entregó a la Cámara una hoja de ruta concreta para aprender y evolucionar, organizada por grupos destinatarios y en horizontes de corto, mediano y largo plazo:</span></p></div>
+          <ul class="case-list">
+            <li><span class="readable"><strong>Cámara y formación:</strong> Creación de un banco estatal de especialistas para una movilización rápida, protocolos y listas de verificación para emergencias, e integración de la gestión de catástrofes, intervención en crisis y primeros auxilios psicológicos en cursos y carreras de ingeniería (respaldada por una matriz de competencias propia).</span></li>
+            <li><span class="readable"><strong>Planificación e infraestructura:</strong> Vías críticas y puentes resistentes a crecidas sin pilares intermedios en el cauce, mayor altura libre y barandas permeables, caminos de emergencia asfaltados previamente, permisos ágiles siguiendo el ejemplo de nueve puentes modulares construidos en cinco meses y una revisión crítica de hábitos tradicionales («¿Por qué instalar la infraestructura principal en el sótano?»).</span></li>
+            <li><span class="readable"><strong>Gestión y ética:</strong> Responsabilidades claras entre administraciones y un abordaje abierto de dilemas reales — como reconstruir frente a reubicar, o protección de datos frente a seguridad en emergencias.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Plena soberanía mediante una gobernanza en tres etapas</h2>
+          <div class="text-block"><p><span class="readable">En lugar de textos de IA sin supervisión, un reparto claro de responsabilidades en tres etapas aseguró el rigor técnico y la legitimidad democrática del resultado:</span></p></div>
+          <div class="gov-grid">
+            <div class="gov-step">
+              <div class="gov-step__title">1. Borrador el mismo día</div>
+              <p>Esa misma tarde, todos los participantes recibieron un borrador de IA de 27 páginas elaborado exclusivamente a partir de sus cerca de 1.200 aportes propios.</p>
+            </div>
+            <div class="gov-step gov-step--accent">
+              <div class="gov-step__title">2. Fase de eco («inteligencia orgánica»)</div>
+              <p>En un plazo acotado, la «inteligencia orgánica» de los participantes revisó y completó el borrador, incorporando ajustes técnicos concretos en materia de infraestructura.</p>
+            </div>
+            <div class="gov-step">
+              <div class="gov-step__title">3. Soberanía editorial de la Cámara</div>
+              <p>La gerencia de la Cámara realizó la edición final, redactó por cuenta propia la introducción, la visión general y los agradecimientos, y trasladó al anexo los análisis detallados de conflictos y cronogramas.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <h2>Impacto más allá de la jornada</h2>
+          <div class="text-block"><p><span class="readable">De un solo día de trabajo nació una publicación oficial de 40 páginas que ya genera resultados concretos: la Cámara llevó las conclusiones directamente a mesas técnicas con la Cámara de Psicoterapeutas de NRW (sobre preparación psicológica de los equipos en terreno) y con la Oficina Federal de Protección Civil y Asistencia en Catástrofes (BBK).</span></p></div>
+          <div class="source-box">
+            <strong>Documento original de la Cámara (en alemán):</strong><br>
+            <a class="case-link" href="https://ikbaunrw.de/kammer/aktuell/meldungen/Von-der-Erfahrung-zur-Umsetzung-IK-Bau-NRW-veroeffentlicht-Abschlussdokument-zur-Fluthilfe.php" target="_blank" rel="noopener">Ver el comunicado oficial y descargar la publicación en ikbaunrw.de</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="aci-section aci-cta-section">
+      <div class="grid section-grid">
+        <div class="left"></div>
+        <div class="right">
+          <div class="cta-panel">
+            <h2 class="cta-title">¿Afronta su asociación o cámara una definición estratégica similar?</h2>
+            <p>Ya sea una jornada técnica, un foro de miembros o un retiro de junta directiva: en una breve conversación inicial para pensar con anticipación aclaramos con franqueza si este diseño de proceso encaja con su tema — y cuándo siguen siendo más adecuados los formatos clásicos.</p>
+            <a class="solid-btn" href="mailto:hello@think-smart.io?subject=Conversaci%C3%B3n%20inicial%20ACI%20%E2%80%93%20Caso%20IK-Bau">Solicitar una conversación</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="ts-footer-slot"></div>
+
+  <script src="components.js"></script>
+  <script>
+    ThinkSmartComponents.mount();
+  </script>
+
+  <script data-goatcounter="https://thinksmart.goatcounter.com/count"
+          async src="//gc.zgo.at/count.js"></script>
+
+</body>
+</html>
